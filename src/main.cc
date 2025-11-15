@@ -3,7 +3,6 @@
 #include "cliopt.hpp"
 #include "streamer.hpp"
 #include "calNode.hpp"
-#include "charVec.hpp"
 #include "rpn.hpp"
 #include "cal.hpp"
 

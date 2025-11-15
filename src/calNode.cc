@@ -1,5 +1,4 @@
 #include "calNode.hpp"
-#include "charVec.hpp"
 #include <iostream>
 #include <vector>
 
@@ -15,14 +14,15 @@ void calNodeio(const calNode& nodes) {
 }
 
 std::vector<calNode>& parseVector(std::vector<char>& vec) {
-    std::vector<char> temp;
+    // std::vector<char> temp;
+    std::string temp = "";
     std::vector<calNode>& nodes = *new std::vector<calNode>();
     for (size_t i = 0; i < vec.size(); ++i) {
         if (std::isdigit(vec[i]) || vec[i] == '.') {
-            temp.push_back(vec[i]);
+            temp += vec[i];
         } else {
             if (!temp.empty()) {
-                nodes.push_back({charvecToDouble(temp), '\0', true, false});
+                nodes.push_back({std::stod(temp), '\0', true, false});
                 temp.clear();
             } 
             if (vec[i] != '&' && vec[i] != '=' && vec[i] != '\0') {
@@ -32,10 +32,9 @@ std::vector<calNode>& parseVector(std::vector<char>& vec) {
                 break;
             }
         }
-
     }
     if (!temp.empty()) {
-        nodes.push_back({charvecToDouble(temp), '\0', true, false});
+        nodes.push_back({std::stod(temp), '\0', true, false});
         temp.clear();
     }
     return nodes;
