@@ -1,7 +1,0 @@
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/clicalc.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/edit_cache.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/rebuild_cache.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/list_install_components.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/install.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/install/local.dir
-/Users/maoyingzhe/Desktop/Work/Project/clicalc/build/CMakeFiles/install/strip.dir
