@@ -1,4 +1,4 @@
-# CLICalc
+# CLI-Calc
 
 [![C++](https://img.shields.io/badge/C%2B%2B-17-brightgreen.svg)](https://isocpp.org/)  
 A small command-line calculator written in C++ that evaluates arithmetic expressions using a Reverse Polish Notation (RPN) pipeline and supports several math functions and unit conversions.
@@ -29,12 +29,6 @@ A small command-line calculator written in C++ that evaluates arithmetic express
 > [!tip]
 > These instructions assume a Unix-like system (macOS, Linux). On macOS you can use Homebrew; on Linux use your package manager for dependencies.
 
-1. Make a build directory and configure:
-
-```bash
-cmake -S . -B build
-```
-
 1. Build with CMake:
 
 ```bash
@@ -45,7 +39,7 @@ make -j8
 cd ..
 ```
 
-1. The executable will be in `build/bin/clicalc`.
+2. The executable will be in `build/bin/clicalc`.
 
 ### Dependencies
 
@@ -114,10 +108,3 @@ cmake -S . -B build && cmake --build build --target clicalc
 ./build/bin/clicalc -i "2+3*4"
 ```
 
-## Contributing
-
-Contributions and bug reports are welcome. Please open issues and PRs with tests or usage examples.
-
----
-
-If you want, I can add a test harness or simple unit tests and a CI config next — tell me how you'd like to test evaluation results (e.g., map of inputs to expected outputs).
