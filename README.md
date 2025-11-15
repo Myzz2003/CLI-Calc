@@ -108,3 +108,7 @@ cmake -S . -B build && cmake --build build --target clicalc
 ./build/bin/clicalc -i "2+3*4"
 ```
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
