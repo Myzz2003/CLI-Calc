@@ -48,12 +48,14 @@ int main(int argc, char* argv[]) {
 
     if (!(verbose == true)) {
         StreamSuppressor sp(std::cout);
-        res = std::stod(convertMathExp2Digits(input));
+        auto exp = convertMathExp2Digits(input);
+        res = ultimate_proc(exp);
     }
     else {
         std::cout << "Verbose mode enabled.\r\n";
         std::cout << "Input Expression: " << expression << "\r\n";
-        res = std::stod(convertMathExp2Digits(input));
+        auto exp = convertMathExp2Digits(input);
+        res = ultimate_proc(exp);
     }
 
     std::cout << expression << res;
