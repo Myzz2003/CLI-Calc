@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/clicalc.dir/src/calNode.cc.o CMakeFiles/clicalc.dir/src/charVec.cc.o CMakeFiles/clicalc.dir/src/main.cc.o CMakeFiles/clicalc.dir/src/rpn.cc.o -o bin/clicalc

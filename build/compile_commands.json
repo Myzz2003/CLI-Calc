@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/build",
+  "command": "/usr/bin/c++  -I/Users/maoyingzhe/Desktop/Work/Project/clicalc/src -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/clicalc.dir/src/calNode.cc.o -c /Users/maoyingzhe/Desktop/Work/Project/clicalc/src/calNode.cc",
+  "file": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/src/calNode.cc",
+  "output": "CMakeFiles/clicalc.dir/src/calNode.cc.o"
+},
+{
+  "directory": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/build",
+  "command": "/usr/bin/c++  -I/Users/maoyingzhe/Desktop/Work/Project/clicalc/src -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/clicalc.dir/src/charVec.cc.o -c /Users/maoyingzhe/Desktop/Work/Project/clicalc/src/charVec.cc",
+  "file": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/src/charVec.cc",
+  "output": "CMakeFiles/clicalc.dir/src/charVec.cc.o"
+},
+{
+  "directory": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/build",
+  "command": "/usr/bin/c++  -I/Users/maoyingzhe/Desktop/Work/Project/clicalc/src -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/clicalc.dir/src/main.cc.o -c /Users/maoyingzhe/Desktop/Work/Project/clicalc/src/main.cc",
+  "file": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/src/main.cc",
+  "output": "CMakeFiles/clicalc.dir/src/main.cc.o"
+},
+{
+  "directory": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/build",
+  "command": "/usr/bin/c++  -I/Users/maoyingzhe/Desktop/Work/Project/clicalc/src -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/clicalc.dir/src/rpn.cc.o -c /Users/maoyingzhe/Desktop/Work/Project/clicalc/src/rpn.cc",
+  "file": "/Users/maoyingzhe/Desktop/Work/Project/clicalc/src/rpn.cc",
+  "output": "CMakeFiles/clicalc.dir/src/rpn.cc.o"
+}
+]
